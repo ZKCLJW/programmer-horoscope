@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const TEXT = `Mercury is in retrograde, but it changes nothing: your code works on your machine, dies in production, and the stars are legally barred from explaining.`;
+const TEXT = `Mercury climbs through your house of legacy code this week: you will open a file you wrote in March, read it like a stranger's diary, and deny everything.`;
 
 // Validate before writing: the gate requires UTF-8 text of 1..159
 // characters, not only whitespace.
